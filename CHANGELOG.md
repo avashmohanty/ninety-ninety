@@ -6,3 +6,4 @@
 - Markdown, CSV and HTML reports.
 - Synthetic sample data, deterministic generator and unit tests.
 - Push scripts for bash and PowerShell.
+- README thumbnail in docs/.

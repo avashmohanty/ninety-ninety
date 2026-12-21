@@ -1,5 +1,7 @@
 # ninety-ninety
 
+![ninety-ninety: catch tasks stuck at 90% before they slip](docs/ninety-ninety-thumbnail.png)
+
 **Catch tasks stuck at "almost done" before they slip.**
 
 There's an old joke in delivery: the first 90% of the work takes 90% of the time, and the last 10% takes the other 90%. Every program has a handful of tasks that hit 85 or 90 percent and then sit there, week after week, still reported Green. `ninety-ninety` reads the percent-complete history you already have and points at them.
@@ -105,6 +107,7 @@ ninety_ninety/      core logic, report writers, CLI
 tests/              unit tests (unittest, also run under pytest)
 sample_data/        synthetic snapshots and actuals
 scripts/            sample data generator
+docs/               README thumbnail (1200x627, also used for social preview)
 push_to_github.sh   publish script (bash); push_to_github.ps1 for Windows
 ```
 
