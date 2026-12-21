@@ -1,0 +1,541 @@
+task_id,task_name,workstream,owner_role,snapshot_date,percent_complete,due_date,reported_status
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-09-07,57,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-09-14,72,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-09-21,85,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-09-28,100,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-10-05,100,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-10-12,100,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-10-19,100,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-10-26,100,2026-09-28,Green
+LRK-101,Configure access matrix,Cutover,Tech Lead,2026-11-02,100,2026-09-28,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-09-07,52,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-09-14,65,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-09-21,77,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-09-28,90,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-10-05,100,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-10-12,100,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-10-19,100,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-10-26,100,2026-10-03,Green
+LRK-102,Validate audit trail,Reporting,Tech Lead,2026-11-02,100,2026-10-03,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-09-07,23,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-09-14,39,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-09-21,52,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-09-28,67,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-10-05,81,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-10-12,94,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-10-19,100,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-10-26,100,2026-10-15,Green
+LRK-103,Review archive job,Integrations,Data Engineer,2026-11-02,100,2026-10-15,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-09-07,43,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-09-14,69,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-09-21,94,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-09-28,100,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-10-05,100,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-10-12,100,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-10-19,100,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-10-26,100,2026-09-23,Green
+LRK-104,Configure SLA alerts,Reporting,Data Engineer,2026-11-02,100,2026-09-23,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-09-07,69,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-09-14,80,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-09-21,94,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-09-28,100,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-10-05,100,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-10-12,100,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-10-19,100,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-10-26,100,2026-09-25,Green
+LRK-105,Build audit trail,Data Migration,Developer,2026-11-02,100,2026-09-25,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-09-07,40,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-09-14,56,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-09-21,68,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-09-28,82,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-10-05,93,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-10-12,100,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-10-19,100,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-10-26,100,2026-10-08,Green
+LRK-106,Configure trainer guide,Cutover,Change Lead,2026-11-02,100,2026-10-08,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-09-07,32,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-09-14,42,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-09-21,53,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-09-28,68,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-10-05,78,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-10-12,89,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-10-19,100,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-10-26,100,2026-10-18,Green
+LRK-107,Load archive job,Data Migration,Test Lead,2026-11-02,100,2026-10-18,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-09-07,34,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-09-14,46,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-09-21,56,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-09-28,65,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-10-05,78,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-10-12,88,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-10-19,99,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-10-26,100,2026-10-20,Green
+LRK-108,Document label templates,Integrations,Test Lead,2026-11-02,100,2026-10-20,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-09-07,26,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-09-14,43,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-09-21,60,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-09-28,76,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-10-05,95,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-10-12,100,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-10-19,100,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-10-26,100,2026-10-07,Green
+LRK-109,Build archive job,Reporting,Test Lead,2026-11-02,100,2026-10-07,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-09-07,34,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-09-14,56,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-09-21,78,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-09-28,100,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-10-05,100,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-10-12,100,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-10-19,100,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-10-26,100,2026-09-28,Green
+LRK-110,Validate user roles,Testing,Test Lead,2026-11-02,100,2026-09-28,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-09-07,62,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-09-14,75,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-09-21,84,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-09-28,94,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-10-05,100,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-10-12,100,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-10-19,100,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-10-26,100,2026-10-01,Green
+LRK-111,Review batch schedule,Cutover,Test Lead,2026-11-02,100,2026-10-01,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-09-07,30,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-09-14,47,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-09-21,65,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-09-28,80,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-10-05,97,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-10-12,100,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-10-19,100,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-10-26,100,2026-10-06,Green
+LRK-112,Review pricing rules,Cutover,Business Analyst,2026-11-02,100,2026-10-06,Green
+LRK-113,Review label templates,Training,Test Lead,2026-09-07,6,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-09-14,13,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-09-21,21,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-09-28,27,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-10-05,33,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-10-12,40,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-10-19,47,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-10-26,51,2026-12-17,Green
+LRK-113,Review label templates,Training,Test Lead,2026-11-02,58,2026-12-17,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-09-07,28,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-09-14,35,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-09-21,40,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-09-28,48,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-10-05,55,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-10-12,63,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-10-19,68,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-10-26,75,2026-11-19,Green
+LRK-114,Validate invoice feed,Training,Business Analyst,2026-11-02,83,2026-11-19,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-09-07,27,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-09-14,35,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-09-21,41,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-09-28,46,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-10-05,56,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-10-12,62,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-10-19,70,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-10-26,77,2026-11-20,Green
+LRK-115,Load batch schedule,Training,Business Analyst,2026-11-02,83,2026-11-20,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-09-07,23,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-09-14,27,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-09-21,32,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-09-28,39,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-10-05,46,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-10-12,52,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-10-19,56,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-10-26,63,2026-12-11,Green
+LRK-116,Sign off user roles,Integrations,Developer,2026-11-02,69,2026-12-11,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-09-07,8,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-09-14,17,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-09-21,26,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-09-28,33,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-10-05,43,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-10-12,52,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-10-19,62,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-10-26,69,2026-11-19,Green
+LRK-117,Validate pricing rules,Cutover,Tech Lead,2026-11-02,80,2026-11-19,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-09-07,20,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-09-14,28,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-09-21,33,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-09-28,40,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-10-05,45,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-10-12,52,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-10-19,60,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-10-26,66,2026-12-01,Green
+LRK-118,Configure SLA alerts,Testing,Developer,2026-11-02,72,2026-12-01,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-09-07,7,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-09-14,16,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-09-21,22,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-09-28,30,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-10-05,38,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-10-12,44,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-10-19,53,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-10-26,62,2026-12-02,Green
+LRK-119,Configure access matrix,Reporting,Business Analyst,2026-11-02,69,2026-12-02,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-09-07,25,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-09-14,31,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-09-21,35,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-09-28,40,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-10-05,48,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-10-12,54,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-10-19,59,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-10-26,66,2026-12-08,Green
+LRK-120,Document SLA alerts,Data Migration,Business Analyst,2026-11-02,71,2026-12-08,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-09-07,11,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-09-14,18,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-09-21,25,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-09-28,33,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-10-05,41,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-10-12,50,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-10-19,59,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-10-26,68,2026-11-23,Green
+LRK-121,Build pricing rules,Testing,Test Lead,2026-11-02,75,2026-11-23,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-09-07,22,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-09-14,29,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-09-21,34,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-09-28,43,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-10-05,47,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-10-12,54,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-10-19,61,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-10-26,67,2026-12-03,Green
+LRK-122,Validate access matrix,Data Migration,Developer,2026-11-02,71,2026-12-03,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-09-07,14,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-09-14,19,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-09-21,25,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-09-28,33,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-10-05,38,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-10-12,44,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-10-19,50,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-10-26,54,2026-12-21,Green
+LRK-123,Review access matrix,Training,Change Lead,2026-11-02,59,2026-12-21,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-09-07,24,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-09-14,29,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-09-21,35,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-09-28,44,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-10-05,49,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-10-12,57,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-10-19,63,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-10-26,72,2026-11-25,Green
+LRK-124,Configure invoice feed,Integrations,Data Engineer,2026-11-02,78,2026-11-25,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-09-07,4,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-09-14,11,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-09-21,17,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-09-28,26,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-10-05,32,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-10-12,39,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-10-19,47,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-10-26,53,2026-12-10,Green
+LRK-125,Load KPI pack,Reporting,Tech Lead,2026-11-02,59,2026-12-10,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-09-07,25,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-09-14,32,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-09-21,38,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-09-28,45,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-10-05,49,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-10-12,54,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-10-19,63,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-10-26,67,2026-12-03,Green
+LRK-126,Build pricing rules,Cutover,Test Lead,2026-11-02,74,2026-12-03,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-09-07,11,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-09-14,19,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-09-21,24,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-09-28,33,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-10-05,38,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-10-12,44,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-10-19,52,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-10-26,59,2026-12-06,Green
+LRK-127,Configure KPI pack,Training,Tech Lead,2026-11-02,67,2026-12-06,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-09-07,25,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-09-14,31,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-09-21,35,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-09-28,43,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-10-05,48,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-10-12,54,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-10-19,59,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-10-26,66,2026-12-07,Green
+LRK-128,Load SLA alerts,Training,Data Engineer,2026-11-02,71,2026-12-07,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-09-07,22,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-09-14,28,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-09-21,36,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-09-28,41,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-10-05,48,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-10-12,56,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-10-19,63,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-10-26,70,2026-11-27,Green
+LRK-129,Configure access matrix,Training,Data Engineer,2026-11-02,76,2026-11-27,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-09-07,6,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-09-14,15,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-09-21,24,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-09-28,31,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-10-05,43,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-10-12,49,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-10-19,58,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-10-26,68,2026-11-21,Green
+LRK-130,Configure batch schedule,Cutover,Tech Lead,2026-11-02,75,2026-11-21,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-09-07,14,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-09-14,19,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-09-21,26,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-09-28,31,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-10-05,38,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-10-12,43,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-10-19,51,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-10-26,58,2026-12-12,Green
+LRK-131,Load audit trail,Integrations,Data Engineer,2026-11-02,65,2026-12-12,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-09-07,13,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-09-14,19,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-09-21,27,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-09-28,32,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-10-05,39,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-10-12,45,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-10-19,52,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-10-26,57,2026-12-15,Green
+LRK-132,Load access matrix,Training,Business Analyst,2026-11-02,64,2026-12-15,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-09-07,19,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-09-14,25,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-09-21,31,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-09-28,35,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-10-05,42,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-10-12,47,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-10-19,52,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-10-26,58,2026-12-16,Green
+LRK-133,Document KPI pack,Reporting,Change Lead,2026-11-02,65,2026-12-16,Green
+LRK-134,Build archive job,Training,Test Lead,2026-09-07,1,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-09-14,11,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-09-21,19,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-09-28,28,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-10-05,37,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-10-12,46,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-10-19,55,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-10-26,62,2026-11-24,Green
+LRK-134,Build archive job,Training,Test Lead,2026-11-02,73,2026-11-24,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-09-07,0,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-09-14,7,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-09-21,15,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-09-28,24,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-10-05,31,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-10-12,38,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-10-19,46,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-10-26,54,2026-12-08,Green
+LRK-135,Configure invoice feed,Training,Test Lead,2026-11-02,62,2026-12-08,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-09-07,0,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-09-14,7,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-09-21,15,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-09-28,22,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-10-05,29,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-10-12,37,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-10-19,44,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-10-26,52,2026-12-10,Green
+LRK-136,Build pricing rules,Testing,Test Lead,2026-11-02,58,2026-12-10,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-09-07,3,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-09-14,10,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-09-21,17,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-09-28,24,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-10-05,31,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-10-12,39,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-10-19,44,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-10-26,53,2026-12-15,Green
+LRK-137,Sign off vendor master,Testing,Change Lead,2026-11-02,58,2026-12-15,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-09-07,0,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-09-14,7,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-09-21,18,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-09-28,22,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-10-05,30,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-10-12,38,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-10-19,47,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-10-26,54,2026-12-08,Green
+LRK-138,Map archive job,Integrations,Test Lead,2026-11-02,61,2026-12-08,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-09-07,21,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-09-14,26,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-09-21,34,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-09-28,41,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-10-05,45,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-10-12,54,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-10-19,61,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-10-26,65,2026-12-02,Green
+LRK-139,Load label templates,Testing,Business Analyst,2026-11-02,71,2026-12-02,Green
+LRK-140,Map access matrix,Testing,Developer,2026-09-07,1,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-09-14,11,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-09-21,19,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-09-28,27,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-10-05,33,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-10-12,44,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-10-19,51,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-10-26,58,2026-12-01,Green
+LRK-140,Map access matrix,Testing,Developer,2026-11-02,66,2026-12-01,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-09-07,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-09-14,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-09-21,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-09-28,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-10-05,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-10-12,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-10-19,0,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-10-26,11,2026-12-12,Green
+LRK-141,Sign off trainer guide,Integrations,Test Lead,2026-11-02,22,2026-12-12,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-09-07,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-09-14,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-09-21,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-09-28,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-10-05,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-10-12,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-10-19,0,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-10-26,13,2026-12-19,Green
+LRK-142,Sign off batch schedule,Training,Data Engineer,2026-11-02,22,2026-12-19,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-09-07,0,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-09-14,0,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-09-21,0,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-09-28,0,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-10-05,0,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-10-12,0,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-10-19,5,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-10-26,19,2026-12-06,Green
+LRK-143,Configure batch schedule,Cutover,Change Lead,2026-11-02,31,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-09-07,10,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-09-14,17,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-09-21,23,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-09-28,31,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-10-05,38,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-10-12,44,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-10-19,51,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-10-26,51,2026-12-06,Green
+LRK-144,Configure pricing rules,Integrations,Data Engineer,2026-11-02,51,2026-12-06,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-09-07,6,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-09-14,13,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-09-21,21,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-09-28,28,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-10-05,35,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-10-12,41,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-10-19,49,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-10-26,49,2026-12-07,Green
+LRK-145,Sign off access matrix,Cutover,Developer,2026-11-02,49,2026-12-07,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-09-07,6,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-09-14,12,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-09-21,20,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-09-28,26,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-10-05,33,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-10-12,41,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-10-19,47,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-10-26,47,2026-12-11,Green
+LRK-146,Configure audit trail,Testing,Test Lead,2026-11-02,47,2026-12-11,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-09-07,18,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-09-14,35,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-09-21,50,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-09-28,63,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-10-05,79,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-10-12,93,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-10-19,93,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-10-26,93,2026-12-03,Green
+LRK-147,Document vendor master,Data Migration,Change Lead,2026-11-02,95,2026-12-03,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-09-07,18,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-09-14,31,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-09-21,46,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-09-28,60,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-10-05,74,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-10-12,86,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-10-19,87,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-10-26,87,2026-11-17,Green
+LRK-148,Sign off pricing rules,Data Migration,Test Lead,2026-11-02,87,2026-11-17,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-09-07,17,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-09-14,29,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-09-21,43,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-09-28,59,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-10-05,72,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-10-12,85,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-10-19,85,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-10-26,85,2026-11-29,Green
+LRK-149,Configure access matrix,Training,Test Lead,2026-11-02,86,2026-11-29,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-09-07,19,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-09-14,31,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-09-21,46,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-09-28,61,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-10-05,76,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-10-12,88,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-10-19,88,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-10-26,90,2026-11-24,Green
+LRK-150,Map user roles,Integrations,Business Analyst,2026-11-02,90,2026-11-24,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-09-07,21,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-09-14,44,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-09-21,66,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-09-28,85,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-10-05,85,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-10-12,85,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-10-19,85,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-10-26,85,2026-11-25,Green
+LRK-151,Sign off pricing rules,Testing,Business Analyst,2026-11-02,87,2026-11-25,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-09-07,18,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-09-14,35,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-09-21,49,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-09-28,65,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-10-05,81,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-10-12,94,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-10-19,94,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-10-26,94,2026-11-17,Green
+LRK-152,Document archive job,Testing,Change Lead,2026-11-02,94,2026-11-17,Green
+LRK-153,Build label templates,Testing,Developer,2026-09-07,25,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-09-14,47,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-09-21,70,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-09-28,91,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-10-05,91,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-10-12,92,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-10-19,93,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-10-26,94,2026-11-18,Green
+LRK-153,Build label templates,Testing,Developer,2026-11-02,95,2026-11-18,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-09-07,22,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-09-14,48,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-09-21,69,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-09-28,88,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-10-05,89,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-10-12,90,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-10-19,90,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-10-26,92,2026-12-04,Green
+LRK-154,Validate batch schedule,Cutover,Data Engineer,2026-11-02,92,2026-12-04,Green
+LRK-155,Map user roles,Reporting,Test Lead,2026-09-07,26,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-09-14,46,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-09-21,69,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-09-28,88,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-10-05,88,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-10-12,89,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-10-19,89,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-10-26,90,2026-11-26,Amber
+LRK-155,Map user roles,Reporting,Test Lead,2026-11-02,90,2026-11-26,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-09-07,18,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-09-14,33,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-09-21,46,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-09-28,60,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-10-05,75,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-10-12,88,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-10-19,88,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-10-26,88,2026-12-02,Amber
+LRK-156,Sign off label templates,Data Migration,Business Analyst,2026-11-02,89,2026-12-02,Amber
+LRK-157,Configure trainer guide,Integrations,Developer,2026-09-07,5,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-09-14,8,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-09-21,11,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-09-28,13,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-10-05,17,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-10-12,20,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-10-19,24,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-10-26,30,2026-11-28,Green
+LRK-157,Configure trainer guide,Integrations,Developer,2026-11-02,32,2026-11-28,Green
+LRK-158,Document label templates,Training,Test Lead,2026-09-07,4,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-09-14,6,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-09-21,14,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-09-28,17,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-10-05,19,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-10-12,21,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-10-19,28,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-10-26,30,2026-11-23,Green
+LRK-158,Document label templates,Training,Test Lead,2026-11-02,35,2026-11-23,Green
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-09-07,2,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-09-14,5,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-09-21,11,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-09-28,13,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-10-05,18,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-10-12,21,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-10-19,23,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-10-26,28,2026-11-30,Amber
+LRK-159,Document vendor master,Reporting,Data Engineer,2026-11-02,31,2026-11-30,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-09-07,2,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-09-14,7,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-09-21,9,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-09-28,11,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-10-05,16,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-10-12,18,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-10-19,23,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-10-26,26,2026-12-06,Amber
+LRK-160,Configure trainer guide,Integrations,Change Lead,2026-11-02,29,2026-12-06,Amber
